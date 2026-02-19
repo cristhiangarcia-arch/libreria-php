@@ -1,0 +1,55 @@
+2026-02-03 13:29:36 | admin | LOGIN_OK | auth |  | username=admin
+2026-02-03 13:29:36 | admin | VIEW | admin |  | panel
+2026-02-03 13:29:38 | admin | VIEW | admin |  | panel
+2026-02-03 13:31:14 | admin | LOGIN_OK | auth |  | username=admin
+2026-02-03 13:31:14 | admin | VIEW | admin |  | panel
+2026-02-03 13:31:34 | admin | DELETE | libros | 15 | titulo=dawda
+2026-02-03 13:31:38 | admin | VIEW | admin |  | panel
+2026-02-03 13:31:38 | admin | VIEW | admin |  | panel
+2026-02-03 13:31:57 | anon | LOGOUT | auth |  | 
+2026-02-03 13:32:26 | admin | LOGIN_OK | auth |  | username=admin
+2026-02-03 13:32:26 | admin | VIEW | admin |  | panel
+2026-02-03 13:32:44 | admin | UPDATE | libros | 5 | titulo=Alicia en el país de las maravillas
+2026-02-03 13:32:59 | admin | UPDATE | libros | 5 | titulo=Alicia en el país de las maravillas
+2026-02-03 13:33:13 | admin | UPDATE | libros | 5 | titulo=Alicia en el país de las maravillas
+2026-02-03 13:33:41 | admin | UPDATE | libros | 5 | titulo=Alicia en el país de las maravillas
+2026-02-03 13:34:11 | admin | UPDATE | libros | 5 | titulo=Alicia en el país de las maravillas
+2026-02-03 13:35:39 | anon | LOGOUT | auth |  | 
+2026-02-03 13:38:06 | anon | LOGIN_FAIL | auth |  | username=cgarcia
+2026-02-03 13:38:16 | anon | LOGIN_FAIL | auth |  | username=cgarcia
+2026-02-03 13:38:37 | admin | LOGIN_OK | auth |  | username=admin
+2026-02-03 13:38:37 | admin | VIEW | admin |  | panel
+2026-02-03 13:38:38 | admin | VIEW | admin |  | panel
+2026-02-03 13:38:43 | admin | VIEW | admin |  | panel
+2026-02-03 13:38:47 | anon | LOGOUT | auth |  | 
+2026-02-03 13:39:46 | admin | LOGIN_OK | auth |  | username=admin
+2026-02-03 13:39:46 | admin | VIEW | admin |  | panel
+2026-02-03 13:40:06 | admin | CREATE | editoriales |  | editorial=Fuerza Lectura
+2026-02-03 13:40:13 | admin | UPDATE | editoriales | 21 | editorial=Fuerza Lectura
+2026-02-03 13:40:16 | admin | DELETE | editoriales | 21 | 
+2026-02-03 13:40:21 | admin | VIEW | admin |  | panel
+2026-02-03 13:40:23 | anon | LOGOUT | auth |  | 
+2026-02-03 13:42:21 | admin | LOGIN_OK | auth |  | username=admin
+2026-02-03 13:42:21 | admin | VIEW | admin |  | panel
+2026-02-03 13:42:27 | admin | VIEW | admin |  | panel
+2026-02-03 13:43:24 | anon | LOGOUT | auth |  | 
+2026-02-03 13:47:11 | admin | LOGIN_OK | auth |  | username=admin
+2026-02-03 13:47:11 | admin | VIEW | admin |  | panel
+2026-02-05 17:19:34 | admin | LOGIN_OK | auth |  | username=admin
+2026-02-05 17:19:34 | admin | VIEW | admin |  | panel
+2026-02-05 17:19:55 | admin | UPDATE | libros | 5 | titulo=Alicia en el país de las maravillas 3
+2026-02-05 17:20:17 | admin | VIEW | admin |  | panel
+2026-02-05 17:20:24 | admin | VIEW | admin |  | panel
+2026-02-05 18:48:16 | admin | LOGIN_OK | auth |  | username=admin
+2026-02-05 18:48:16 | admin | VIEW | admin |  | panel
+2026-02-05 18:48:25 | admin | VIEW | admin |  | panel
+2026-02-05 18:48:29 | admin | VIEW | admin |  | panel
+2026-02-07 15:45:29 | admin | LOGIN_OK | auth |  | username=admin
+2026-02-07 15:45:29 | admin | VIEW | admin |  | panel
+2026-02-07 15:45:34 | anon | LOGOUT | auth |  | 
+2026-02-12 12:49:55 | admin | LOGIN_OK | auth |  | username=admin
+2026-02-12 12:49:55 | admin | VIEW | admin |  | panel
+2026-02-19 19:49:41 | admin | LOGIN_OK | auth |  | username=admin
+2026-02-19 19:49:41 | admin | VIEW | admin |  | panel
+2026-02-19 20:05:02 | admin | VIEW | admin |  | panel
+2026-02-19 20:05:03 | anon | LOGOUT | auth |  | 
