@@ -5,7 +5,7 @@ Aplicación web de gestión de librería desarrollada en PHP puro con MySQL/Mari
 ## 🔗 Demo online
 https://cristhiangarcia.solvam.net/libros-php/index.php
 
-## 👤 Credenciales (demo)
+## 👤 Credenciales
 - Usuario: admin
 - Contraseña: 1234
 
